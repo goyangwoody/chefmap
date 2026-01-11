@@ -1,0 +1,21 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.env
+.env.local
+.local/
+out/
+
+# Raw HTML files (large, not needed for deployment)
+data-scripts/raw/
+
+# Replit
+.replit
+replit.nix
+.cache/
+
+# Attached assets (spec documents)
+attached_assets/

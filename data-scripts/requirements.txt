@@ -1,0 +1,5 @@
+# Python dependencies for data scripts
+beautifulsoup4
+pandas
+requests
+python-dotenv

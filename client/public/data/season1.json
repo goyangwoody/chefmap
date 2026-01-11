@@ -1,0 +1,4265 @@
+{
+  "chefs": [
+    {
+      "id": "chef-2-1",
+      "nameKo": "김도윤",
+      "realName": null,
+      "team": "WHITE",
+      "description": "현 미슐랭 1스타 오너 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-2",
+      "nameKo": "김승민",
+      "realName": null,
+      "team": "WHITE",
+      "description": "마스터셰프 코리아 1 우승자",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-3",
+      "nameKo": "남정석",
+      "realName": null,
+      "team": "WHITE",
+      "description": "국내 채소 요리 1인자",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-4",
+      "nameKo": "박준우",
+      "realName": null,
+      "team": "WHITE",
+      "description": "마스터셰프 코리아 1 준우승",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-5",
+      "nameKo": "방기수",
+      "realName": null,
+      "team": "WHITE",
+      "description": "국내 첫 미슐랭 1스타 前 총괄 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-6",
+      "nameKo": "선경 롱게스트",
+      "realName": null,
+      "team": "WHITE",
+      "description": "레스토랑 익스프레스 우승자",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-7",
+      "nameKo": "안유성",
+      "realName": null,
+      "team": "WHITE",
+      "description": "대한민국 16대 조리 명장",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-8",
+      "nameKo": "에드워드 리",
+      "realName": null,
+      "team": "WHITE",
+      "description": "2010 아이언 셰프 우승자 [1]",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "RUNNER_UP",
+          "round": 6,
+          "labelKo": "준우승자",
+          "rankMin": 2,
+          "rankMax": 2,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-9",
+      "nameKo": "여경래",
+      "realName": null,
+      "team": "WHITE",
+      "description": "중식 그랜드 마스터",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-10",
+      "nameKo": "오세득",
+      "realName": null,
+      "team": "WHITE",
+      "description": "하이브리드 스타 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-11",
+      "nameKo": "이영숙",
+      "realName": null,
+      "team": "WHITE",
+      "description": "한식대첩2 우승자",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-12",
+      "nameKo": "장호준",
+      "realName": null,
+      "team": "WHITE",
+      "description": "일식 끝판왕",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "SEMIFINAL_ELIM",
+          "round": 5,
+          "labelKo": "5R 세미 파이널 탈락",
+          "rankMin": 3,
+          "rankMax": 5,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-13",
+      "nameKo": "정지선",
+      "realName": null,
+      "team": "WHITE",
+      "description": "한국 최초 여성 중식 스타 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "SEMIFINAL_ELIM",
+          "round": 5,
+          "labelKo": "5R 세미 파이널 탈락",
+          "rankMin": 3,
+          "rankMax": 5,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-14",
+      "nameKo": "조셉 리저우드",
+      "realName": null,
+      "team": "WHITE",
+      "description": "현 미슐랭 1스타 오너 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-15",
+      "nameKo": "조은주",
+      "realName": null,
+      "team": "WHITE",
+      "description": "세계 3대 요리 대회 2관왕",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-16",
+      "nameKo": "최강록",
+      "realName": null,
+      "team": "WHITE",
+      "description": "마스터셰프 코리아 2 우승자",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-17",
+      "nameKo": "최지형",
+      "realName": null,
+      "team": "WHITE",
+      "description": "세계가 인정한 이북 요리 전문가",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-18",
+      "nameKo": "최현석",
+      "realName": null,
+      "team": "WHITE",
+      "description": "대한민국 대표 스타 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "SEMIFINAL_ELIM",
+          "round": 5,
+          "labelKo": "5R 세미 파이널 탈락",
+          "rankMin": 3,
+          "rankMax": 5,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-19",
+      "nameKo": "파브리치오 페라리",
+      "realName": null,
+      "team": "WHITE",
+      "description": "15년 연속 이탈리아 미슐랭 1스타 오너 셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-2-20",
+      "nameKo": "황진선",
+      "realName": null,
+      "team": "WHITE",
+      "description": "2017-2019 미슐랭 1스타 오너셰프",
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-1",
+      "nameKo": "간귀",
+      "realName": "현상욱",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "현상욱",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-2",
+      "nameKo": "고기 깡패",
+      "realName": "데이비드 리",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "데이비드 리",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-3",
+      "nameKo": "고프로",
+      "realName": "고민영",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "고민영",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-4",
+      "nameKo": "골목식당 1호",
+      "realName": "이창재",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이창재",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-5",
+      "nameKo": "공사판 셰프",
+      "realName": "정우영",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "정우영",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-6",
+      "nameKo": "광속 요리사",
+      "realName": "우현일",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "우현일",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-7",
+      "nameKo": "국내파스타",
+      "realName": "이태우",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이태우",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-8",
+      "nameKo": "급식 대가",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-9",
+      "nameKo": "껌이지 형",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-10",
+      "nameKo": "나폴리 맛피아",
+      "realName": "권성준",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "권성준",
+        "ranking": {
+          "season": 1,
+          "stageCode": "WINNER",
+          "round": 6,
+          "labelKo": "최종 우승자",
+          "rankMin": 1,
+          "rankMax": 1,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-11",
+      "nameKo": "남극 셰프",
+      "realName": "강경갑",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "강경갑",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-12",
+      "nameKo": "뉴욕 장금이",
+      "realName": "이연주",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이연주",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-13",
+      "nameKo": "더티 코리안",
+      "realName": "이준호",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이준호",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-14",
+      "nameKo": "돌아온 소년",
+      "realName": "채낙영",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "채낙영",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-15",
+      "nameKo": "라따뚜이",
+      "realName": "오준석",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "오준석",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-16",
+      "nameKo": "레시피 뱅크",
+      "realName": "심광섭",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "심광섭",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-17",
+      "nameKo": "만찢남",
+      "realName": "조광효",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "조광효",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-18",
+      "nameKo": "멜버른 베스트",
+      "realName": "한민호",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "한민호",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-19",
+      "nameKo": "반찬 셰프",
+      "realName": "송하슬람",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "송하슬람",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-20",
+      "nameKo": "방구석 다이닝",
+      "realName": "박원상",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박원상",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-21",
+      "nameKo": "본업도 잘하는 남자",
+      "realName": "오스틴 강",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "오스틴 강",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-22",
+      "nameKo": "봉주부",
+      "realName": "김봉수",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김봉수",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-23",
+      "nameKo": "불꽃 남자",
+      "realName": "박성우",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박성우",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-24",
+      "nameKo": "뷔페집 둘째딸",
+      "realName": "최서우",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "최서우",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-25",
+      "nameKo": "비빔대왕",
+      "realName": "유비빔",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "유비빔",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-26",
+      "nameKo": "빙그레",
+      "realName": "이세인",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이세인",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-27",
+      "nameKo": "셀럽의 셰프",
+      "realName": "임희원",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "임희원",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-28",
+      "nameKo": "슈퍼땅콩",
+      "realName": "정혜민",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "정혜민",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-29",
+      "nameKo": "스페인 모델",
+      "realName": "변성현",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "변성현",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-30",
+      "nameKo": "승우아빠",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-31",
+      "nameKo": "시크릿 코스",
+      "realName": "박준승",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박준승",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-32",
+      "nameKo": "안산 백종원",
+      "realName": "강기복",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "강기복",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-33",
+      "nameKo": "야키토리왕",
+      "realName": "김병묵",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김병묵",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"}
+      }
+    },
+    {
+      "id": "chef-3-34",
+      "nameKo": "영탉",
+      "realName": "오준탁",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "오준탁",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-35",
+      "nameKo": "오사카 한식선생님",
+      "realName": "김대발",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김대발",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-36",
+      "nameKo": "요리하는 돌아이",
+      "realName": "윤남노",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "윤남노",
+        "ranking": {
+          "season": 1,
+          "stageCode": "SEMIFINAL_ELIM",
+          "round": 5,
+          "labelKo": "5R 세미 파이널 탈락",
+          "rankMin": 3,
+          "rankMax": 5,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-37",
+      "nameKo": "요리하는 첼리스트",
+      "realName": "이혜승",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이혜승",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-38",
+      "nameKo": "원투쓰리",
+      "realName": "배경준",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "배경준",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-39",
+      "nameKo": "월클 레시피",
+      "realName": "최현목",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "최현목",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-40",
+      "nameKo": "은수저",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+         "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-41",
+      "nameKo": "이모카세 1호",
+      "realName": "김미령",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김미령",
+        "ranking": {
+          "season": 1,
+          "stageCode": "SEMIFINAL_ELIM",
+          "round": 5,
+          "labelKo": "5R 세미 파이널 탈락",
+          "rankMin": 3,
+          "rankMax": 5,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-42",
+      "nameKo": "일식 타짜",
+      "realName": "박세진",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박세진",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-43",
+      "nameKo": "잠봉뵈르맨",
+      "realName": "조지 더럼",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "조지 더럼",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-44",
+      "nameKo": "장사천재 조사장",
+      "realName": "조서형",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "조서형",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-45",
+      "nameKo": "정육맨",
+      "realName": "차원대",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "차원대",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-46",
+      "nameKo": "제빵 요리사",
+      "realName": "코바야시 스스무",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "코바야시 스스무",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-47",
+      "nameKo": "제주 게하 셰프",
+      "realName": "황태원",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "황태원",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+      }}
+    },
+    {
+      "id": "chef-3-48",
+      "nameKo": "중식 여신",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-49",
+      "nameKo": "짹짹이",
+      "realName": "김지훈태",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김지훈태",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-50",
+      "nameKo": "천만 백반",
+      "realName": "안경숙",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "안경숙",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-51",
+      "nameKo": "철가방 요리사",
+      "realName": "임태훈",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "임태훈",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R4_ELIM",
+          "round": 4,
+          "labelKo": "4R 흑백 혼합 팀전: 레스토랑 미션 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-52",
+      "nameKo": "청와대 셰프",
+      "realName": "장지수",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "장지수",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-53",
+      "nameKo": "치킨 대통령",
+      "realName": "안병태",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "안병태",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-54",
+      "nameKo": "캐나다 삼촌",
+      "realName": "최진모",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "최진모",
+        "links": [
+          {
+            "href": "https://www.youtube.com/@caesam",
+            "label": "유튜브 아이콘"
+          }
+        ],
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-55",
+      "nameKo": "캠핑맨",
+      "realName": "박재현",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박재현",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-56",
+      "nameKo": "코리안 타코킹",
+      "realName": "진우범",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "진우범",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-57",
+      "nameKo": "쿠킹텔러",
+      "realName": "조은빛",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "조은빛",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-58",
+      "nameKo": "키친 갱스터",
+      "realName": "박지영",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박지영",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R2_ELIM",
+          "round": 2,
+          "labelKo": "2R 1VS1 흑백 대전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-59",
+      "nameKo": "타이 셀렉트",
+      "realName": "파우",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "파우",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-60",
+      "nameKo": "탈북 요리사",
+      "realName": "김원준",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김원준",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-61",
+      "nameKo": "통닭맨",
+      "realName": "박건순",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박건순",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-62",
+      "nameKo": "트리플 스타",
+      "realName": "강승원",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "강승원",
+        "ranking": {
+          "season": 1,
+          "stageCode": "SEMIFINAL_ELIM",
+          "round": 5,
+          "labelKo": "5R 세미 파이널 탈락",
+          "rankMin": 3,
+          "rankMax": 5,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-63",
+      "nameKo": "평가절하",
+      "realName": "박정현",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박정현",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-64",
+      "nameKo": "포커페이스",
+      "realName": "김현빈",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김현빈",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-65",
+      "nameKo": "풀메 요리사",
+      "realName": "박태윤",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박태윤",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-66",
+      "nameKo": "프렌치돌",
+      "realName": "장한이",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "장한이",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+      }}
+    },
+    {
+      "id": "chef-3-67",
+      "nameKo": "한식 꼰대",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-68",
+      "nameKo": "해피버스데이",
+      "realName": "김원기",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김원기",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-69",
+      "nameKo": "헬스 키친",
+      "realName": "이승준",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이승준",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-70",
+      "nameKo": "호랑이 포차",
+      "realName": null,
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-71",
+      "nameKo": "황금 막내",
+      "realName": "김예림",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김예림",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-72",
+      "nameKo": "황금삽",
+      "realName": "구승민",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "구승민",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-73",
+      "nameKo": "후포리 촌놈",
+      "realName": "박철",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "박철",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-74",
+      "nameKo": "히든 천재",
+      "realName": "김태성",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김태성",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R3_ELIM",
+          "round": 3,
+          "labelKo": "3R 흑백 팀전 & 패자부활전 최종 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-75",
+      "nameKo": "B급 셰프",
+      "realName": "강병욱",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "강병욱",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-76",
+      "nameKo": "KO든램지",
+      "realName": "고해수",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "고해수",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-77",
+      "nameKo": "25년 공군요리사",
+      "realName": "김구숙",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "김구숙",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-78",
+      "nameKo": "300억 반찬 CEO",
+      "realName": "민요한",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "민요한",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-79",
+      "nameKo": "4.8.100",
+      "realName": "고석현",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "고석현",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    },
+    {
+      "id": "chef-3-80",
+      "nameKo": "50억 초밥왕",
+      "realName": "이경재",
+      "team": "BLACK",
+      "description": null,
+      "tags": [],
+      "imageUrl": null,
+      "meta": {
+        "본명": "이경재",
+        "ranking": {
+          "season": 1,
+          "stageCode": "R1_ELIM",
+          "round": 1,
+          "labelKo": "1R 흑수저 결정전 탈락",
+          "rankMin": null,
+          "rankMax": null,
+          "sourceRef": "namu_wiki_result_image"
+        }
+      }
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-1",
+      "nameKo": "윤서울",
+      "address": "서울특별시 강남구 선릉로 805, 1층",
+      "lat": 37.5241263043193,
+      "lng": 127.038982210697,
+      "region": null,
+      "links": {},
+      "tags": []
+    },
+    {
+      "id": "rest-2",
+      "nameKo": "모리노아루요",
+      "address": "제주특별자치도 제주시 애월읍 하소로 769-58",
+      "lat": 33.418710491329,
+      "lng": 126.401101117591,
+      "region": null,
+      "links": {},
+      "tags": []
+    },
+    {
+      "id": "rest-3",
+      "nameKo": "그린볼",
+      "address": "강원특별자치도 강릉시 산양큰길22번길 30 1층",
+      "lat": 37.7787527199465,
+      "lng": 128.917477568021,
+      "region": null,
+      "links": {},
+      "tags": []
+    },
+    {
+      "id": "rest-4",
+      "nameKo": "오쁘띠베르",
+      "address": "서울특별시 종로구 자하문로 47-1",
+      "lat": 37.5802603634986,
+      "lng": 126.970979516515,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5i0YjAeR"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-5",
+      "nameKo": "깃든",
+      "address": "서울특별시 강북구 월계로7나길 46-5 1층 깃든",
+      "lat": 37.6130725436161,
+      "lng": 127.031597789892,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FrKlCbhe",
+        "other": "https://app.catchtable.co.kr/ct/shop/gitdeun_bang"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-6",
+      "nameKo": "가매일식",
+      "address": "광주광역시 서구 상무대로 1104-26",
+      "lat": 35.1525417762542,
+      "lng": 126.88379686439,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5L3o7ygP",
+        "other": "https://app.catchtable.co.kr/ct/shop/gamajp"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-7",
+      "nameKo": "광주옥1947",
+      "address": "광주광역시 서구 상무대로 1104-20",
+      "lat": 35.1525017168397,
+      "lng": 126.883568427782,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GPrXxbm5",
+        "other": "https://app.catchtable.co.kr/ct/shop/gwangjuok1947"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-8",
+      "nameKo": "장수나주곰탕",
+      "address": "광주광역시 서구 대남대로487번길 14",
+      "lat": 35.1516539169895,
+      "lng": 126.88415304529,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/F1Fmohf6",
+        "other": "https://app.catchtable.co.kr/ct/shop/jangsu"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-9",
+      "nameKo": "장수회관",
+      "address": "광주광역시 서구 상무대로 1104-26",
+      "lat": 35.1525417762542,
+      "lng": 126.88379686439,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FgHLOyU0"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-10",
+      "nameKo": "홍보각",
+      "address": "서울특별시 강남구 봉은사로 130",
+      "lat": 37.5052805568865,
+      "lng": 127.028919391781,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5bdxlVR6",
+        "other": "https://app.catchtable.co.kr/ct/shop/hongbogak"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-11",
+      "nameKo": "친밀 제주",
+      "address": "제주특별자치도 제주시 조천읍 남조로 1781",
+      "lat": 33.4269432075484,
+      "lng": 126.673684691736,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GUtJHV59",
+        "other": "https://app.catchtable.co.kr/ct/shop/chinnmeal_jeju"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-12",
+      "nameKo": "나경버섯",
+      "address": "충청남도 부여군 석성면 비당로109번길 100",
+      "lat": 36.2180983946406,
+      "lng": 127.00615627436,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5MU58UoI"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-13",
+      "nameKo": "네기라이브",
+      "address": "서울특별시 성동구 성수이로 97, 5층",
+      "lat": 37.5436475647062,
+      "lng": 127.056584886113,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5OGFhBIJ",
+        "other": "https://app.catchtable.co.kr/ct/shop/negilive"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-14",
+      "nameKo": "네기다이닝라운지",
+      "address": "서울특별시 강남구 도산대로 15길 18, 4층",
+      "lat": 37.5194829189133,
+      "lng": 127.024038696221,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xJNavQPj",
+        "other": "https://app.catchtable.co.kr/ct/shop/negitong"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-15",
+      "nameKo": "네기스키야키",
+      "address": "서울특별시 강남구 논현로 854, 지하1층",
+      "lat": 37.5253215967063,
+      "lng": 127.028865132152,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5fnjS4Ay",
+        "other": "https://app.catchtable.co.kr/ct/shop/negisgyg"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-16",
+      "nameKo": "네기실비",
+      "address": "서울특별시 종로구 새문안로2길 10 디팰리스 B1",
+      "lat": 37.5687030064764,
+      "lng": 126.97198395166,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/Gz51QqAK",
+        "other": "https://app.catchtable.co.kr/ct/shop/negisb"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-17",
+      "nameKo": "네기우나기야",
+      "address": "서울특별시 송파구 잠실로 209 2층",
+      "lat": 37.5138653661709,
+      "lng": 127.106099706239,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FtwMqgDc",
+        "other": "https://app.catchtable.co.kr/ct/shop/negiunagiya"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-18",
+      "nameKo": "모던오뎅 신사점",
+      "address": "서울특별시 강남구 도산대로17길 10 1층",
+      "lat": 37.5193832653743,
+      "lng": 127.024920652047,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/Gtt9dP7I",
+        "other": "https://app.catchtable.co.kr/ct/shop/modern_5"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-19",
+      "nameKo": "캐비스트리",
+      "address": "서울특별시 강남구 도산대로37길 21 1층",
+      "lat": 37.5224791634001,
+      "lng": 127.031153770592,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FqljteXn",
+        "other": "https://app.catchtable.co.kr/ct/shop/Cavistry"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-20",
+      "nameKo": "티엔미미 홍대점",
+      "address": "서울특별시 마포구 양화로 144 머큐어 앰버서더 호텔 4층",
+      "lat": 37.5553436435547,
+      "lng": 126.922393972623,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5PSwkHek",
+        "other": "https://app.catchtable.co.kr/ct/shop/tianmimihongdae"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-21",
+      "nameKo": "EVETT",
+      "address": "서울특별시 강남구 도산대로45길 10-5, 1층",
+      "lat": 37.5234326965405,
+      "lng": 127.036202029788,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/F5bFaeQb",
+        "other": "https://app.catchtable.co.kr/ct/shop/evett"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-22",
+      "nameKo": "프렌치 터치더스카이",
+      "address": "서울특별시 영등포구 여의도동 63로 50, 58층",
+      "lat": 37.5196641552816,
+      "lng": 126.939909338068,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GTgS0Azp",
+        "other": "https://app.catchtable.co.kr/ct/shop/touchthe_sky"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-23",
+      "nameKo": "리북방",
+      "address": "서울특별시 마포구 마포대로1길 16, 2층",
+      "lat": 37.5397308784185,
+      "lng": 126.943142441441,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GFT0uHYF",
+        "other": "https://app.catchtable.co.kr/ct/shop/leebukbang"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-24",
+      "nameKo": "쵸이닷",
+      "address": "서울특별시 강남구 도산대로 457, 3층",
+      "lat": 37.5244485547435,
+      "lng": 127.046552125487,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xdIkQEK4",
+        "other": "https://app.catchtable.co.kr/ct/shop/choidot"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-25",
+      "nameKo": "중앙감속기",
+      "address": "서울특별시 성동구 성수일로6길 7-1, 1층",
+      "lat": 37.5455735247076,
+      "lng": 127.051086163784,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5Z0vuVAX",
+        "other": "https://app.catchtable.co.kr/ct/shop/tyioop77"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-26",
+      "nameKo": "달리아 다이닝",
+      "address": "서울특별시 강남구 도산대로45길 14, 2층",
+      "lat": 37.5232258722082,
+      "lng": 127.035755766179,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5ip79hCp",
+        "other": "https://app.catchtable.co.kr/ct/shop/dahlia_dining"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-27",
+      "nameKo": "중앙가속기",
+      "address": "서울특별시 성동구 성수일로 9, 지하 1층",
+      "lat": 37.5414871351761,
+      "lng": 127.048295417386,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/1846352165?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511241508&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/centralaccelerator"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-28",
+      "nameKo": "파브리키친",
+      "address": "서울특별시 용산구 한강대로15길 23-6, 1층",
+      "lat": 37.5261483522748,
+      "lng": 126.962751005883,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FpZqNpWF",
+        "other": "https://app.catchtable.co.kr/ct/shop/FabriKitchenYongsan"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-29",
+      "nameKo": "진진",
+      "address": "서울특별시 마포구 월드컵북로1길 60, 1층",
+      "lat": 37.553806747709,
+      "lng": 126.918422364162,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FRDW1SBk",
+        "other": "https://app.catchtable.co.kr/ct/shop/jinjin"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-30",
+      "nameKo": "에다마메 남영",
+      "address": "서울특별시 용산구 한강대로76길 11-40, 1층",
+      "lat": 37.5424343680475,
+      "lng": 126.973710778103,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5lCTpUDE",
+        "other": "https://app.catchtable.co.kr/ct/shop/edamame"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-31",
+      "nameKo": "8nrm 팔도강산버거",
+      "address": "서울특별시 마포구 성미산로27길 71",
+      "lat": 37.5663813872335,
+      "lng": 126.920089975499,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FDXSlMph",
+        "other": "https://app.catchtable.co.kr/ct/shop/8nrmburger_seoul"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-32",
+      "nameKo": "가야가야",
+      "address": "서울특별시 서대문구 이화여대5길 7-3",
+      "lat": 37.5581797016461,
+      "lng": 126.945385071922,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/13507856?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511241709&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/gayagaya"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-33",
+      "nameKo": "트리플본국밥",
+      "address": "서울특별시 송파구 법원로11길 11 문정현대지식산업센터 A동 107호",
+      "lat": 37.4846302643031,
+      "lng": 127.118322322397,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/53UDNBxK",
+        "other": "https://app.catchtable.co.kr/ct/shop/triple_"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-34",
+      "nameKo": "논데",
+      "address": "서울특별시 종로구 종로18길 37 하이뷰디아트 2층",
+      "lat": 37.5686709762324,
+      "lng": 126.991503819335,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xCrwnpdT",
+        "other": "https://app.catchtable.co.kr/ct/shop/sushinonde"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-35",
+      "nameKo": "스낵바 논데",
+      "address": "서울특별시 성동구 왕십리로 58, 1층 108호",
+      "lat": 37.5426958782317,
+      "lng": 127.045205280472,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/IxWlDRkz",
+        "other": "https://app.catchtable.co.kr/ct/shop/snackbar_nonde"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-36",
+      "nameKo": "참치논데",
+      "address": "서울특별시 광진구 능동로37길 35, 2층",
+      "lat": 37.5585187448563,
+      "lng": 127.077899169073,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5chDPz3g",
+        "other": "https://app.catchtable.co.kr/ct/shop/CHAMCHINONDE"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-37",
+      "nameKo": "을지로 스시논데 사카바",
+      "address": "서울특별시 중구 을지로15길 32, 지하 1층",
+      "lat": 37.5681000086275,
+      "lng": 126.994413610574,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/2061995196?c=15.00,0,0,0,dh&placePath=/menu?fromPanelNum=1&additionalHeight=76&timestamp=202511241712&locale=ko&svcName=map_pcv5&fromPanelNum=1&additionalHeight=76&timestamp=202511241712&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/hyeonil"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-38",
+      "nameKo": "비아 톨레도 파스타바",
+      "address": "서울특별시 용산구 원효로83길 7-2, 1층",
+      "lat": 37.5400463233952,
+      "lng": 126.967753812614,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xt5n8Lv0",
+        "other": "https://app.catchtable.co.kr/ct/shop/viatoledo"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-39",
+      "nameKo": "저저",
+      "address": "서울특별시 중구 퇴계로41길 31",
+      "lat": 37.5631796259556,
+      "lng": 126.995516853171,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xCBEIIj4",
+        "other": "https://app.catchtable.co.kr/ct/shop/jeojeo"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-40",
+      "nameKo": "팔발라 삼청본점",
+      "address": "서울특별시 종로구 삼청로61",
+      "lat": 37.5813702027947,
+      "lng": 126.980626156482,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/Gc4SGSmY",
+        "other": "https://app.catchtable.co.kr/ct/shop/Y2F0Y2hfRkFreVJOak4xWThFVFJlaDdUSDVJUT09"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-41",
+      "nameKo": "팔발라 드 코코 압구정 로데오점",
+      "address": "서울특별시 강남구 언주로172길 54 1층",
+      "lat": 37.5268432256129,
+      "lng": 127.038032539484,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xmtzOjFV",
+        "other": "https://app.catchtable.co.kr/ct/shop/falbalas_de_coco"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-42",
+      "nameKo": "스낵바 에이넷",
+      "address": "서울특별시 강남구 논현로159길 46-6",
+      "lat": 37.522434697363,
+      "lng": 127.024463630001,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5z5vbW3y",
+        "other": "https://app.catchtable.co.kr/ct/shop/aaaa4"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-43",
+      "nameKo": "조광 101",
+      "address": "서울특별시 송파구 새말로10길 8",
+      "lat": 37.4822372129744,
+      "lng": 127.127311561889,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/F2vYcmjk",
+        "other": "https://app.catchtable.co.kr/ct/shop/cho__kwang"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-44",
+      "nameKo": "윰드",
+      "address": "서울특별시 강남구 도산대로58길 18",
+      "lat": 37.522058292923,
+      "lng": 127.041195289247,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FpZPKIjF",
+        "other": "https://app.catchtable.co.kr/ct/shop/ummd"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-45",
+      "nameKo": "마마리마켓",
+      "address": "서울특별시 성동구 연무장18길 16",
+      "lat": 37.5392888004233,
+      "lng": 127.0619662359,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5snXnQSC",
+        "other": "https://app.catchtable.co.kr/ct/shop/vingle_restaurant-mingles"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-46",
+      "nameKo": "마마리다이닝",
+      "address": "서울특별시 영등포구 국제금융로 10 IFC몰 L3층 306호",
+      "lat": 37.5251775245928,
+      "lng": 126.924876706923,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5jC3PZh2",
+        "other": "https://app.catchtable.co.kr/ct/shop/mamaleedining"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-47",
+      "nameKo": "피델리오",
+      "address": "서울특별시 마포구 월드컵로19길 31-1, 3층",
+      "lat": 37.5560380337276,
+      "lng": 126.907959238848,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/G4wxHZBp",
+        "other": "https://app.catchtable.co.kr/ct/shop/fidelio."
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-48",
+      "nameKo": "묵정",
+      "address": "서울특별시 중구 퇴계로48길 17, 1층",
+      "lat": 37.5618174934699,
+      "lng": 127.000459409773,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/1406914963?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511241843&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/mukjung"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-49",
+      "nameKo": "블그레",
+      "address": "서울특별시 강남구 논현로175길 101-4, 4층",
+      "lat": 37.5224844642666,
+      "lng": 127.021024577276,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/x7BzjuvH",
+        "other": "https://app.catchtable.co.kr/ct/shop/blgre_sinsa"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-50",
+      "nameKo": "비스트로 스파크 띵스버거",
+      "address": "서울특별시 강남구 압구정로 330",
+      "lat": 37.5282720655424,
+      "lng": 127.037654045502,
+      "region": null,
+      "links": {
+        "other": "https://app.catchtable.co.kr/ct/shop/spark"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-51",
+      "nameKo": "마늘집",
+      "address": "서울특별시 마포구 양화로3길 15, 2층 201호",
+      "lat": 37.5496445433809,
+      "lng": 126.911480973563,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/x5GjxSHt",
+        "other": "https://app.catchtable.co.kr/ct/shop/maneuljjim"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-52",
+      "nameKo": "전주비빔소리",
+      "address": "전북특별자치도 전주시 덕진구 건지산로 53-3",
+      "lat": 35.85526149498,
+      "lng": 127.136116543409,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5wfAdGuk"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-53",
+      "nameKo": "부토",
+      "address": "서울특별시 용산구 한남대로27가길 32, 지2층",
+      "lat": 37.5381037269269,
+      "lng": 127.002567874377,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5mYg62vn",
+        "other": "https://app.catchtable.co.kr/ct/shop/butohannam"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-54",
+      "nameKo": "Common Era (한식연구소 R&D Chef)",
+      "address": "서울특별시 용산구 이태원로 251 4층",
+      "lat": 37.5372989804158,
+      "lng": 127.000463219419,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/1116875948?c=15.00,0,0,0,dh",
+        "other": "https://app.catchtable.co.kr/ct/shop/common_era"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-55",
+      "nameKo": "야키토리묵",
+      "address": "서울특별시 마포구 성미산로 165-1, 1층",
+      "lat": 37.5646633414656,
+      "lng": 126.92456870688,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5h3E7NMU",
+        "other": "https://app.catchtable.co.kr/ct/shop/yakitorimook"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-56",
+      "nameKo": "야키토리묵 신사점",
+      "address": "서울특별시 강남구 강남대로152길 23 지하1층 야키토리묵 신사",
+      "lat": 37.517681361192,
+      "lng": 127.021226273398,
+      "region": null,
+      "links": {
+        "other": "https://app.catchtable.co.kr/ct/shop/yakitorimook_sinsa"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-57",
+      "nameKo": "탄막",
+      "address": "서울특별시 용산구 한강대로84길 5-3 1층 15호",
+      "lat": 37.5438077391288,
+      "lng": 126.972815686433,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GwpK17JJ",
+        "other": "https://app.catchtable.co.kr/ct/shop/tanmak"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-58",
+      "nameKo": "디핀",
+      "address": "서울특별시 중구 퇴계로 411",
+      "lat": 37.5657793622516,
+      "lng": 127.017212536149,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/52lhP4jW",
+        "other": "https://app.catchtable.co.kr/ct/shop/deepin"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-59",
+      "nameKo": "디핀옥수",
+      "address": "서울특별시 성동구 독서당로 194 지하1층",
+      "lat": 37.542682678877,
+      "lng": 127.012658771098,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/F0Kn5rBq",
+        "other": "https://app.catchtable.co.kr/ct/shop/deepin_oksu"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-60",
+      "nameKo": "본연",
+      "address": "서울특별시 강남구 논현로 742, 7층",
+      "lat": 37.5182839563241,
+      "lng": 127.029223038718,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GI8nYdrl",
+        "other": "https://app.catchtable.co.kr/ct/shop/bornyon"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-61",
+      "nameKo": "최씨네피자",
+      "address": "대구광역시 수성구 달구벌대로467길 22-24, 1층",
+      "lat": 35.8603605082089,
+      "lng": 128.618955517913,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xGm9XVGt",
+        "other": "https://app.catchtable.co.kr/ct/shop/chooipiuzza"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-62",
+      "nameKo": "즐거운술상",
+      "address": "서울특별시 도봉구 노해로 341 117호 창동, 신원리베르텔",
+      "lat": 37.6514452431588,
+      "lng": 127.045912956978,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/F2vY7FQr",
+        "other": "https://app.catchtable.co.kr/ct/shop/happy_table"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-63",
+      "nameKo": "심야식당세이지",
+      "address": "서울특별시 은평구 연서로27길 13-6",
+      "lat": 37.6179002587646,
+      "lng": 126.917572086532,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FcgUfVvA",
+        "other": "https://app.catchtable.co.kr/ct/shop/simya_saige"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-64",
+      "nameKo": "야끼니꾸세이지",
+      "address": "서울특별시 은평구 연서로27길 13-6",
+      "lat": 37.6179002587646,
+      "lng": 126.917572086532,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xqQEnbjp",
+        "other": "https://app.catchtable.co.kr/ct/shop/hello_saige"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-65",
+      "nameKo": "정릉후후세이지",
+      "address": "서울특별시 성북구 정릉로26길 32",
+      "lat": 37.6035979535957,
+      "lng": 127.011804564032,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FcgUfVvA"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-66",
+      "nameKo": "스낵바세이지&어부bar",
+      "address": "서울특별시 은평구 연서로25길 20-4",
+      "lat": 37.6173848685224,
+      "lng": 126.917150169056,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xcKJlRSu",
+        "other": "https://app.catchtable.co.kr/ct/shop/snackbar_sayzi"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-67",
+      "nameKo": "소금집델리 망원",
+      "address": "서울특별시 마포구 월드컵로 19길 14 2층",
+      "lat": 37.5568240087168,
+      "lng": 126.908235891395,
+      "region": null,
+      "links": {
+        "other": "https://salthousekorea.com/about.html"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-68",
+      "nameKo": "을지로보석",
+      "address": "서울특별시 중구 마른내로11-10, 3층",
+      "lat": 37.565147718078,
+      "lng": 126.989246457821,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FS6OOFs0",
+        "other": "https://app.catchtable.co.kr/ct/shop/euljiloboseog"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-69",
+      "nameKo": "아오이토리",
+      "address": "서울특별시 마포구 와우산로29길 8, K.C빌딩",
+      "lat": 37.5547753182732,
+      "lng": 126.929469982132,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/34658234?placePath=/home?fromPanelNum=1&additionalHeight=76&timestamp=202511241747&locale=ko&svcName=map_pcv5&additionalHeight=76&timestamp=202511241747&locale=ko&svcName=map_pcv5&fromPanelNum=1&c=15.00,0,0,0,dh",
+        "other": "https://app.catchtable.co.kr/ct/shop/bakerycafeaoitori"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-70",
+      "nameKo": "언니네 시골집",
+      "address": "제주특별자치도 제주시 한경면 용수3길 38",
+      "lat": 33.324626202879,
+      "lng": 126.165803526546,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FOMYS38U"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-71",
+      "nameKo": "잭잭",
+      "address": "서울특별시 용산구 회나무로6길 21, 1층",
+      "lat": 37.5380094370883,
+      "lng": 126.988879234066,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/52hwHdFO",
+        "other": "https://app.catchtable.co.kr/ct/shop/JACKJACK"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-72",
+      "nameKo": "엄마 밥상",
+      "address": "경상북도 칠곡군 동명면 팔공산로 157",
+      "lat": 35.9995069853538,
+      "lng": 128.606290023347,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xkxqSpAu",
+        "other": "https://app.catchtable.co.kr/ct/shop/eommababsang"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-73",
+      "nameKo": "미트컬쳐",
+      "address": "강원특별자치도 강릉시 경강로 2629",
+      "lat": 37.7721393347063,
+      "lng": 128.946793465013,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5dxymmBE",
+        "other": "https://app.catchtable.co.kr/ct/shop/meat_culture"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-74",
+      "nameKo": "미미옥 신용산점",
+      "address": "서울특별시 용산구 한강대로15길 27",
+      "lat": 37.526282574268,
+      "lng": 126.962950612322,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xw69nK3c",
+        "other": "https://app.catchtable.co.kr/ct/shop/mimiok"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-75",
+      "nameKo": "미미옥 강남 신논현점",
+      "address": "서울특별시 강남구 봉은사로4길 24",
+      "lat": 37.5032853207645,
+      "lng": 127.026439702234,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xEAsLlpj",
+        "other": "https://app.catchtable.co.kr/ct/shop/mimiok_gangnam"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-76",
+      "nameKo": "쇼니노",
+      "address": "서울특별시 용산구 한강대로21길 17-18",
+      "lat": 37.526325161342,
+      "lng": 126.963431504099,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xPIcEkXA",
+        "other": "https://app.catchtable.co.kr/ct/shop/shawnino"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-77",
+      "nameKo": "버거보이 성수낙낙점",
+      "address": "서울특별시 성동구 아차산로17길 48",
+      "lat": 37.5463937599992,
+      "lng": 127.065889477465,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xmrPfwG6"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-78",
+      "nameKo": "와일드플라워",
+      "address": "서울특별시 서초구 방배로26길19, 1층",
+      "lat": 37.4894264951483,
+      "lng": 126.993907816314,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xc9oeIvW",
+        "other": "https://app.catchtable.co.kr/ct/shop/wildflower_korea"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-79",
+      "nameKo": "문쥬스",
+      "address": "서울특별시 서초구 서초대로25길33, 1층",
+      "lat": 37.4892206813836,
+      "lng": 126.993466281523,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5HtsyslB",
+        "other": "https://app.catchtable.co.kr/ct/shop/moonjuice"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-80",
+      "nameKo": "러브제이미",
+      "address": "서울특별시 서초구 서초대로27길56, 1층",
+      "lat": 37.490529765972,
+      "lng": 126.993659752486,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GEITuOnc",
+        "instagram": "https://instagram.com/lovejamie.korea"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-81",
+      "nameKo": "나우 남영",
+      "address": "서울특별시 용산구 원효로89길 23, 2층",
+      "lat": 37.5407357607493,
+      "lng": 126.967725341072,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xCi30Svt",
+        "other": "https://app.catchtable.co.kr/ct/shop/nawoo_more.better"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-82",
+      "nameKo": "팟카파우",
+      "address": "서울특별시 용산구 신흥로 97-6, 2층",
+      "lat": 37.5451940137369,
+      "lng": 126.984867739327,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/G2UVEypJ",
+        "other": "https://app.catchtable.co.kr/ct/shop/padkapaw"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-83",
+      "nameKo": "낭풍",
+      "address": "서울특별시 마포구 동교로 253",
+      "lat": 37.5625986902306,
+      "lng": 126.924398975018,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/5mYgj8Xq",
+        "instagram": "https://instagram.com/nangpoong_yeonnam"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-84",
+      "nameKo": "야끼호",
+      "address": "서울특별시 영등포구 영중로10길 32-4",
+      "lat": 37.5184094093552,
+      "lng": 126.908454213015,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FqilzTaq",
+        "other": "https://app.catchtable.co.kr/ct/shop/kochi_kr"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-85",
+      "nameKo": "야키토리 혼바",
+      "address": "서울특별시 용산구 후암로 79",
+      "lat": 37.5528555338443,
+      "lng": 126.976428956122,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FCB78dhr",
+        "other": "https://app.catchtable.co.kr/ct/shop/honba_kr"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-86",
+      "nameKo": "코치",
+      "address": "서울특별시 성동구 성덕정17길 11",
+      "lat": 37.5382493640186,
+      "lng": 127.055147682392,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/Fp1R8OIM",
+        "other": "https://app.catchtable.co.kr/ct/shop/kochi"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-87",
+      "nameKo": "아타리",
+      "address": "서울특별시 성동구 성덕정19길 13",
+      "lat": 37.5375571243236,
+      "lng": 127.056672724179,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xNdLiXo1",
+        "other": "https://app.catchtable.co.kr/ct/shop/dd_atari"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-88",
+      "nameKo": "트리드",
+      "address": "서울특별시 강남구 선릉로162길 16 , 2층",
+      "lat": 37.5267080116008,
+      "lng": 127.041691658114,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GgeuuaZV",
+        "other": "https://app.catchtable.co.kr/ct/shop/trid"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-89",
+      "nameKo": "포그",
+      "address": "서울특별시 마포구 백범로16안길 15-1 1층",
+      "lat": 37.54649379406,
+      "lng": 126.942984652684,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/1731553966?c=15.00,0,0,0,dh&placePath=/menu?fromPanelNum=1&additionalHeight=76&timestamp=202511241825&locale=ko&svcName=map_pcv5&fromPanelNum=1&additionalHeight=76&timestamp=202511241825&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/pog_seoul1"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-90",
+      "nameKo": "이야이야앤프렌즈",
+      "address": "서울특별시 강남구 도산대로51길 22",
+      "lat": 37.5244854972266,
+      "lng": 127.0379889201,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xHDkD7cy",
+        "other": "https://app.catchtable.co.kr/ct/shop/yiafriends"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-91",
+      "nameKo": "사브서울",
+      "address": "서울특별시 강남구 논현로175길 6, 지하1층",
+      "lat": 37.5263670759444,
+      "lng": 127.027922375096,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xKQu6k7i",
+        "other": "https://app.catchtable.co.kr/ct/shop/sav_seoul"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-92",
+      "nameKo": "더 시옷",
+      "address": "서울특별시 중구 수표로 30, 2층",
+      "lat": 37.5638329928714,
+      "lng": 126.99039016539,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GROzyRlX",
+        "other": "https://app.catchtable.co.kr/ct/shop/thesiot"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-93",
+      "nameKo": "옹이",
+      "address": "서울특별시 용산구 한남대로 57, 210호",
+      "lat": 37.533664594256,
+      "lng": 127.006885839997,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/1693937106?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511241830&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/oongii"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-94",
+      "nameKo": "이도",
+      "address": "서울특별시 용산구 한강대로50길 14, 1층",
+      "lat": 37.5317374519705,
+      "lng": 126.971514687147,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/xYThfGFj",
+        "other": "https://app.catchtable.co.kr/ct/shop/yidokdiningbar"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-95",
+      "nameKo": "장화",
+      "address": "경상남도 양산시 물금읍 가촌리 1295-3, 103호",
+      "lat": 35.309641144392,
+      "lng": 129.007095002516,
+      "region": null,
+      "links": {
+        "naver": "https://map.naver.com/p/entry/place/1522110432?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511241833&locale=ko&svcName=map_pcv5",
+        "other": "https://app.catchtable.co.kr/ct/shop/janghwa"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-96",
+      "nameKo": "제이드앤워터",
+      "address": "서울특별시 성동구 한림말3길 29",
+      "lat": 37.5436483262883,
+      "lng": 127.015311526062,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/Fk5dEgGS",
+        "other": "https://app.catchtable.co.kr/ct/shop/jadeandwater"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-97",
+      "nameKo": "포노 부오노",
+      "address": "서울특별시 강남구 도산대로45길 8-7, 2층",
+      "lat": 37.5230671928548,
+      "lng": 127.036387716609,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/FQRHdt61",
+        "other": "https://app.catchtable.co.kr/ct/shop/ponobouno"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-98",
+      "nameKo": "넘은 봄",
+      "address": "제주특별자치도 제주시 구좌읍 김녕로1길 75-1, 1층",
+      "lat": 33.5579832476993,
+      "lng": 126.75128950923,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/GDc5SlvV",
+        "other": "https://app.catchtable.co.kr/ct/shop/lastspring"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-99",
+      "nameKo": "오늘의초밥",
+      "address": "경기도 수원시 영통구 센트럴파크로127번길 18, 1층",
+      "lat": 37.2953348548735,
+      "lng": 127.055232867443,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/F6mxz7QO",
+        "other": "https://app.catchtable.co.kr/ct/shop/ohchobab"
+      },
+      "tags": []
+    },
+    {
+      "id": "rest-100",
+      "nameKo": "오초오늘의초밥",
+      "address": "경기도 수원시 영통구 광교중앙로266번길 30 123호",
+      "lat": 37.2923085986238,
+      "lng": 127.068716082301,
+      "region": null,
+      "links": {
+        "naver": "https://naver.me/Fn2ivkOq",
+        "other": "https://app.catchtable.co.kr/ct/shop/ococbab"
+      },
+      "tags": []
+    }
+  ],
+  "appearances": [
+    {
+      "id": 1,
+      "chefId": "chef-2-1",
+      "restaurantId": "rest-1",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 2,
+      "chefId": "chef-2-2",
+      "restaurantId": "rest-2",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 3,
+      "chefId": "chef-2-3",
+      "restaurantId": "rest-3",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 4,
+      "chefId": "chef-2-4",
+      "restaurantId": "rest-4",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 5,
+      "chefId": "chef-2-5",
+      "restaurantId": "rest-5",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 6,
+      "chefId": "chef-2-7",
+      "restaurantId": "rest-6",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 7,
+      "chefId": "chef-2-7",
+      "restaurantId": "rest-7",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 8,
+      "chefId": "chef-2-7",
+      "restaurantId": "rest-8",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 9,
+      "chefId": "chef-2-7",
+      "restaurantId": "rest-9",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 10,
+      "chefId": "chef-2-9",
+      "restaurantId": "rest-10",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 11,
+      "chefId": "chef-2-10",
+      "restaurantId": "rest-11",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 12,
+      "chefId": "chef-2-11",
+      "restaurantId": "rest-12",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 13,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-13",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 14,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-14",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 15,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-15",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 16,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-16",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 17,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-17",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 18,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-18",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 19,
+      "chefId": "chef-2-12",
+      "restaurantId": "rest-19",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 20,
+      "chefId": "chef-2-13",
+      "restaurantId": "rest-20",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 21,
+      "chefId": "chef-2-14",
+      "restaurantId": "rest-21",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 22,
+      "chefId": "chef-2-15",
+      "restaurantId": "rest-22",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 23,
+      "chefId": "chef-2-17",
+      "restaurantId": "rest-23",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 24,
+      "chefId": "chef-2-18",
+      "restaurantId": "rest-24",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 25,
+      "chefId": "chef-2-18",
+      "restaurantId": "rest-25",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 26,
+      "chefId": "chef-2-18",
+      "restaurantId": "rest-26",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 27,
+      "chefId": "chef-2-18",
+      "restaurantId": "rest-27",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 28,
+      "chefId": "chef-2-19",
+      "restaurantId": "rest-28",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 29,
+      "chefId": "chef-2-20",
+      "restaurantId": "rest-29",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 30,
+      "chefId": "chef-3-1",
+      "restaurantId": "rest-30",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 31,
+      "chefId": "chef-3-3",
+      "restaurantId": "rest-31",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 32,
+      "chefId": "chef-3-4",
+      "restaurantId": "rest-32",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 33,
+      "chefId": "chef-3-5",
+      "restaurantId": "rest-33",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 34,
+      "chefId": "chef-3-6",
+      "restaurantId": "rest-34",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 35,
+      "chefId": "chef-3-6",
+      "restaurantId": "rest-35",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 36,
+      "chefId": "chef-3-6",
+      "restaurantId": "rest-36",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 37,
+      "chefId": "chef-3-6",
+      "restaurantId": "rest-37",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 38,
+      "chefId": "chef-3-10",
+      "restaurantId": "rest-38",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 39,
+      "chefId": "chef-3-13",
+      "restaurantId": "rest-39",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 40,
+      "chefId": "chef-3-14",
+      "restaurantId": "rest-40",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 41,
+      "chefId": "chef-3-14",
+      "restaurantId": "rest-41",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 42,
+      "chefId": "chef-3-14",
+      "restaurantId": "rest-42",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 43,
+      "chefId": "chef-3-17",
+      "restaurantId": "rest-43",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 44,
+      "chefId": "chef-3-18",
+      "restaurantId": "rest-44",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 45,
+      "chefId": "chef-3-19",
+      "restaurantId": "rest-45",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 46,
+      "chefId": "chef-3-19",
+      "restaurantId": "rest-46",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 47,
+      "chefId": "chef-3-20",
+      "restaurantId": "rest-47",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 48,
+      "chefId": "chef-3-21",
+      "restaurantId": "rest-48",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 49,
+      "chefId": "chef-3-22",
+      "restaurantId": "rest-49",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 50,
+      "chefId": "chef-3-23",
+      "restaurantId": "rest-50",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 51,
+      "chefId": "chef-3-24",
+      "restaurantId": "rest-51",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 52,
+      "chefId": "chef-3-25",
+      "restaurantId": "rest-52",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 53,
+      "chefId": "chef-3-27",
+      "restaurantId": "rest-53",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 54,
+      "chefId": "chef-3-28",
+      "restaurantId": "rest-54",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 55,
+      "chefId": "chef-3-33",
+      "restaurantId": "rest-55",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 56,
+      "chefId": "chef-3-33",
+      "restaurantId": "rest-56",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 57,
+      "chefId": "chef-3-34",
+      "restaurantId": "rest-57",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 58,
+      "chefId": "chef-3-36",
+      "restaurantId": "rest-58",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 59,
+      "chefId": "chef-3-36",
+      "restaurantId": "rest-59",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 60,
+      "chefId": "chef-3-38",
+      "restaurantId": "rest-60",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 61,
+      "chefId": "chef-3-39",
+      "restaurantId": "rest-61",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 62,
+      "chefId": "chef-3-41",
+      "restaurantId": "rest-62",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 63,
+      "chefId": "chef-3-42",
+      "restaurantId": "rest-63",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 64,
+      "chefId": "chef-3-42",
+      "restaurantId": "rest-64",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 65,
+      "chefId": "chef-3-42",
+      "restaurantId": "rest-65",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 66,
+      "chefId": "chef-3-42",
+      "restaurantId": "rest-66",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 67,
+      "chefId": "chef-3-43",
+      "restaurantId": "rest-67",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 68,
+      "chefId": "chef-3-44",
+      "restaurantId": "rest-68",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 69,
+      "chefId": "chef-3-46",
+      "restaurantId": "rest-69",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 70,
+      "chefId": "chef-3-47",
+      "restaurantId": "rest-70",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 71,
+      "chefId": "chef-3-49",
+      "restaurantId": "rest-71",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 72,
+      "chefId": "chef-3-50",
+      "restaurantId": "rest-72",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 73,
+      "chefId": "chef-3-52",
+      "restaurantId": "rest-73",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 74,
+      "chefId": "chef-3-55",
+      "restaurantId": "rest-74",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 75,
+      "chefId": "chef-3-55",
+      "restaurantId": "rest-75",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 76,
+      "chefId": "chef-3-55",
+      "restaurantId": "rest-76",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 77,
+      "chefId": "chef-3-55",
+      "restaurantId": "rest-77",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 78,
+      "chefId": "chef-3-57",
+      "restaurantId": "rest-78",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 79,
+      "chefId": "chef-3-57",
+      "restaurantId": "rest-79",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 80,
+      "chefId": "chef-3-57",
+      "restaurantId": "rest-80",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 81,
+      "chefId": "chef-3-58",
+      "restaurantId": "rest-81",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 82,
+      "chefId": "chef-3-59",
+      "restaurantId": "rest-82",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 83,
+      "chefId": "chef-3-60",
+      "restaurantId": "rest-83",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 84,
+      "chefId": "chef-3-61",
+      "restaurantId": "rest-84",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 85,
+      "chefId": "chef-3-61",
+      "restaurantId": "rest-85",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 86,
+      "chefId": "chef-3-61",
+      "restaurantId": "rest-86",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 87,
+      "chefId": "chef-3-61",
+      "restaurantId": "rest-87",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 88,
+      "chefId": "chef-3-62",
+      "restaurantId": "rest-88",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 89,
+      "chefId": "chef-3-63",
+      "restaurantId": "rest-89",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 90,
+      "chefId": "chef-3-65",
+      "restaurantId": "rest-90",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 91,
+      "chefId": "chef-3-66",
+      "restaurantId": "rest-91",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 92,
+      "chefId": "chef-3-68",
+      "restaurantId": "rest-92",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 93,
+      "chefId": "chef-3-68",
+      "restaurantId": "rest-93",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 94,
+      "chefId": "chef-3-69",
+      "restaurantId": "rest-94",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 95,
+      "chefId": "chef-3-72",
+      "restaurantId": "rest-95",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 96,
+      "chefId": "chef-3-73",
+      "restaurantId": "rest-96",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 97,
+      "chefId": "chef-3-74",
+      "restaurantId": "rest-97",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 98,
+      "chefId": "chef-3-75",
+      "restaurantId": "rest-98",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 99,
+      "chefId": "chef-3-80",
+      "restaurantId": "rest-99",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    },
+    {
+      "id": 100,
+      "chefId": "chef-3-80",
+      "restaurantId": "rest-100",
+      "season": 1,
+      "episode": null,
+      "round": null,
+      "rank": null
+    }
+  ]
+}
